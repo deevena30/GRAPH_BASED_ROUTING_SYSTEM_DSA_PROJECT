@@ -1,0 +1,90 @@
+{
+  "description": "Configuration file for test case generation",
+  "phase1": {
+    "enabled": true,
+    "place_name": "The Loop, Chicago, Illinois, USA",
+    "network_type": "all",
+    "distance_meters": 500,
+    "num_queries": 25,
+    "testcase_id": 1,
+    "poi_tags": {
+      "amenity": [
+        "restaurant",
+        "cafe",
+        "hospital",
+        "school",
+        "bank"
+      ],
+      "shop": [
+        "supermarket",
+        "bakery"
+      ]
+    },
+    "road_speeds_kmh": {
+      "motorway": 100,
+      "trunk": 90,
+      "primary": 70,
+      "secondary": 60,
+      "tertiary": 50,
+      "unclassified": 40,
+      "residential": 30,
+      "living_street": 20,
+      "service": 15,
+      "motorway_link": 70,
+      "trunk_link": 60,
+      "primary_link": 50,
+      "secondary_link": 40,
+      "tertiary_link": 30,
+      "cycleway": 15,
+      "footway": 5
+    },
+    "output_directory": "testcases",
+    "num_testcases": 1
+  },
+  "phase2": {
+    "enabled": true,
+    "place_name": "The Loop, Chicago, Illinois, USA",
+    "network_type": "all",
+    "distance_meters": 1000,
+    "num_queries": 180,
+    "testcase_id": 1,
+    "poi_tags": {
+      "amenity": [
+        "restaurant",
+        "cafe",
+        "hospital",
+        "school",
+        "bank"
+      ],
+      "shop": [
+        "supermarket",
+        "bakery"
+      ]
+    },
+    "road_speeds_kmh": {
+      "motorway": 100,
+      "trunk": 90,
+      "primary": 70,
+      "secondary": 60,
+      "tertiary": 50,
+      "unclassified": 40,
+      "residential": 30,
+      "living_street": 20,
+      "service": 15,
+      "motorway_link": 70,
+      "trunk_link": 60,
+      "primary_link": 50,
+      "secondary_link": 40,
+      "tertiary_link": 30,
+      "cycleway": 15,
+      "footway": 5
+    },
+    "output_directory": "testcases"
+  },
+  "notes": {
+    "place_name": "Change to generate test cases for different locations",
+    "distance_meters": "Increase for larger graph, decrease for smaller",
+    "num_queries": "Number of queries to generate in each test case",
+    "testcase_id": "Unique ID for test case (generates graph_N.json, queries_N.json, output_N.json)"
+  }
+}

@@ -1,0 +1,268 @@
+{
+    "meta": {
+        "id": "qset_1"
+    },
+    "events": [
+        {
+            "id": 1,
+            "type": "shortest_path",
+            "source": 1260,
+            "target": 814,
+            "mode": "time",
+            "constraints": {}
+        },
+        {
+            "id": 2,
+            "type": "shortest_path",
+            "source": 553,
+            "target": 457,
+            "mode": "time",
+            "constraints": {}
+        },
+        {
+            "id": 3,
+            "type": "shortest_path",
+            "source": 1529,
+            "target": 359,
+            "mode": "time",
+            "constraints": {
+                "forbidden_nodes": [
+                    959,
+                    602
+                ],
+                "forbidden_road_types": [
+                    "secondary_link"
+                ]
+            }
+        },
+        {
+            "id": 4,
+            "type": "shortest_path",
+            "source": 1827,
+            "target": 978,
+            "mode": "time",
+            "constraints": {}
+        },
+        {
+            "id": 5,
+            "type": "shortest_path",
+            "source": 777,
+            "target": 1023,
+            "mode": "time",
+            "constraints": {
+                "forbidden_nodes": [
+                    1733,
+                    694
+                ]
+            }
+        },
+        {
+            "id": 6,
+            "type": "shortest_path",
+            "source": 1489,
+            "target": 445,
+            "mode": "time",
+            "constraints": {}
+        },
+        {
+            "id": 7,
+            "type": "shortest_path",
+            "source": 1693,
+            "target": 1687,
+            "mode": "time",
+            "constraints": {
+                "forbidden_road_types": [
+                    "primary"
+                ]
+            }
+        },
+        {
+            "id": 8,
+            "type": "shortest_path",
+            "source": 1894,
+            "target": 1951,
+            "mode": "time",
+            "constraints": {}
+        },
+        {
+            "id": 9,
+            "type": "shortest_path",
+            "source": 43,
+            "target": 246,
+            "mode": "time",
+            "constraints": {}
+        },
+        {
+            "id": 10,
+            "type": "shortest_path",
+            "source": 1942,
+            "target": 1083,
+            "mode": "time",
+            "constraints": {
+                "forbidden_road_types": [
+                    "cycleway"
+                ]
+            }
+        },
+        {
+            "id": 11,
+            "type": "shortest_path",
+            "source": 1654,
+            "target": 860,
+            "mode": "time",
+            "constraints": {}
+        },
+        {
+            "id": 12,
+            "type": "shortest_path",
+            "source": 1516,
+            "target": 1269,
+            "mode": "time",
+            "constraints": {}
+        },
+        {
+            "id": 13,
+            "type": "shortest_path",
+            "source": 1274,
+            "target": 1278,
+            "mode": "time",
+            "constraints": {
+                "forbidden_nodes": [
+                    528,
+                    456
+                ]
+            }
+        },
+        {
+            "id": 14,
+            "type": "shortest_path",
+            "source": 1700,
+            "target": 483,
+            "mode": "time",
+            "constraints": {}
+        },
+        {
+            "id": 15,
+            "type": "shortest_path",
+            "source": 1368,
+            "target": 1000,
+            "mode": "time",
+            "constraints": {}
+        },
+        {
+            "id": 16,
+            "type": "shortest_path",
+            "source": 837,
+            "target": 173,
+            "mode": "time",
+            "constraints": {}
+        },
+        {
+            "id": 17,
+            "type": "shortest_path",
+            "source": 4,
+            "target": 775,
+            "mode": "time",
+            "constraints": {
+                "forbidden_nodes": [
+                    1812,
+                    1245
+                ]
+            }
+        },
+        {
+            "id": 18,
+            "type": "shortest_path",
+            "source": 1829,
+            "target": 1182,
+            "mode": "time",
+            "constraints": {}
+        },
+        {
+            "id": 19,
+            "type": "shortest_path",
+            "source": 309,
+            "target": 710,
+            "mode": "time",
+            "constraints": {
+                "forbidden_nodes": [
+                    1012,
+                    1042
+                ]
+            }
+        },
+        {
+            "id": 20,
+            "type": "shortest_path",
+            "source": 107,
+            "target": 254,
+            "mode": "time",
+            "constraints": {
+                "forbidden_nodes": [
+                    1875,
+                    1087
+                ]
+            }
+        },
+        {
+            "id": 21,
+            "type": "shortest_path",
+            "source": 1614,
+            "target": 884,
+            "mode": "time",
+            "constraints": {
+                "forbidden_road_types": [
+                    "trunk"
+                ]
+            }
+        },
+        {
+            "id": 22,
+            "type": "shortest_path",
+            "source": 1853,
+            "target": 993,
+            "mode": "time",
+            "constraints": {
+                "forbidden_nodes": [
+                    903,
+                    673
+                ],
+                "forbidden_road_types": [
+                    "motorway"
+                ]
+            }
+        },
+        {
+            "id": 23,
+            "type": "shortest_path",
+            "source": 992,
+            "target": 303,
+            "mode": "time",
+            "constraints": {
+                "forbidden_road_types": [
+                    "motorway_link"
+                ]
+            }
+        },
+        {
+            "id": 24,
+            "type": "shortest_path",
+            "source": 1584,
+            "target": 425,
+            "mode": "time",
+            "constraints": {}
+        },
+        {
+            "id": 25,
+            "type": "shortest_path",
+            "source": 740,
+            "target": 1219,
+            "mode": "time",
+            "constraints": {
+                "forbidden_road_types": [
+                    "cycleway"
+                ]
+            }
+        }
+    ]
+}
